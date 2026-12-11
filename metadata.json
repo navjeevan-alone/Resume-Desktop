@@ -1,0 +1,6 @@
+{
+  "name": "Resume — Windows Productivity Utility",
+  "description": "Minimal, local-first Windows productivity desktop utility to start intentionally, resume unfinished tasks with next-action checkpoints, and track focused work time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
